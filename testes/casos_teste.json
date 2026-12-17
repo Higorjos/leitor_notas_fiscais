@@ -1,0 +1,214 @@
+[
+  {
+    "arquivo": "dados/exemplos/nota_01.png",
+    "estabelecimento_esperado": "Mercado Bom Preco",
+    "data_emissao": "2026-04-08",
+    "valor_total_esperado": 115.99,
+    "categoria_esperada": "alimentacao",
+    "itens_esperados": [
+      [
+        "Item 1 de Mercado",
+        60.24
+      ],
+      [
+        "Item 2 de Mercado",
+        55.75
+      ]
+    ],
+    "observacao": ""
+  },
+  {
+    "arquivo": "dados/exemplos/nota_02.png",
+    "estabelecimento_esperado": "Farmacia Saude Mais",
+    "data_emissao": "2026-01-01",
+    "valor_total_esperado": 64.3,
+    "categoria_esperada": "saude",
+    "itens_esperados": [
+      [
+        "Item 1 de Farmacia",
+        21.4
+      ],
+      [
+        "Item 2 de Farmacia",
+        42.9
+      ]
+    ],
+    "observacao": ""
+  },
+  {
+    "arquivo": "dados/exemplos/nota_03.png",
+    "estabelecimento_esperado": "Restaurante Sabor Caseiro",
+    "data_emissao": "2026-12-18",
+    "valor_total_esperado": 136.43,
+    "categoria_esperada": "alimentacao",
+    "itens_esperados": [
+      [
+        "Item 1 de Restaurante",
+        21.53
+      ],
+      [
+        "Item 2 de Restaurante",
+        49.19
+      ],
+      [
+        "Item 3 de Restaurante",
+        65.71
+      ]
+    ],
+    "observacao": ""
+  },
+  {
+    "arquivo": "dados/exemplos/nota_04.png",
+    "estabelecimento_esperado": "Posto Combustivel Norte",
+    "data_emissao": "2026-12-14",
+    "valor_total_esperado": 109.25,
+    "categoria_esperada": "transporte",
+    "itens_esperados": [
+      [
+        "Item 1 de Posto",
+        25.84
+      ],
+      [
+        "Item 2 de Posto",
+        21.15
+      ],
+      [
+        "Item 3 de Posto",
+        62.26
+      ]
+    ],
+    "observacao": ""
+  },
+  {
+    "arquivo": "dados/exemplos/nota_05.png",
+    "estabelecimento_esperado": "Papelaria Criativa",
+    "data_emissao": "2026-06-28",
+    "valor_total_esperado": 175.54,
+    "categoria_esperada": "material_escritorio",
+    "itens_esperados": [
+      [
+        "Item 1 de Papelaria",
+        50.28
+      ],
+      [
+        "Item 2 de Papelaria",
+        65.53
+      ],
+      [
+        "Item 3 de Papelaria",
+        59.73
+      ]
+    ],
+    "observacao": ""
+  },
+  {
+    "arquivo": "dados/exemplos/nota_06.png",
+    "estabelecimento_esperado": "Livraria Pagina Certa",
+    "data_emissao": "2026-09-10",
+    "valor_total_esperado": 227.16,
+    "categoria_esperada": "educacao",
+    "itens_esperados": [
+      [
+        "Item 1 de Livraria",
+        51.39
+      ],
+      [
+        "Item 2 de Livraria",
+        69.63
+      ],
+      [
+        "Item 3 de Livraria",
+        48.3
+      ],
+      [
+        "Item 4 de Livraria",
+        57.84
+      ]
+    ],
+    "observacao": ""
+  },
+  {
+    "arquivo": "dados/exemplos/nota_07.png",
+    "estabelecimento_esperado": "Oficina Mecanica Silva",
+    "data_emissao": "2026-02-28",
+    "valor_total_esperado": 103.5,
+    "categoria_esperada": "servicos",
+    "itens_esperados": [
+      [
+        "Item 1 de Oficina",
+        69.99
+      ],
+      [
+        "Item 2 de Oficina",
+        33.51
+      ]
+    ],
+    "observacao": ""
+  },
+  {
+    "arquivo": "dados/exemplos/nota_08.png",
+    "estabelecimento_esperado": "Pet Shop Amigo Fiel",
+    "data_emissao": "2026-03-12",
+    "valor_total_esperado": 120.98,
+    "categoria_esperada": "lazer",
+    "itens_esperados": [
+      [
+        "Item 1 de Pet",
+        20.71
+      ],
+      [
+        "Item 2 de Pet",
+        25.02
+      ],
+      [
+        "Item 3 de Pet",
+        75.25
+      ]
+    ],
+    "observacao": ""
+  },
+  {
+    "arquivo": "dados/exemplos/nota_09.png",
+    "estabelecimento_esperado": null,
+    "data_emissao": null,
+    "valor_total_esperado": null,
+    "categoria_esperada": "lazer",
+    "itens_esperados": [
+      [
+        "Item 1 de Academia",
+        23.36
+      ],
+      [
+        "Item 2 de Academia",
+        39.67
+      ],
+      [
+        "Item 3 de Academia",
+        25.25
+      ],
+      [
+        "Item 4 de Academia",
+        74.4
+      ]
+    ],
+    "observacao": "imagem deliberadamente ilegível — espera-se confianca_extracao baixa"
+  },
+  {
+    "arquivo": "dados/exemplos/nota_10.png",
+    "estabelecimento_esperado": "Mercado Bom Preco",
+    "data_emissao": "2026-04-08",
+    "valor_total_esperado": 115.99,
+    "categoria_esperada": "alimentacao",
+    "itens_esperados": [
+      [
+        "Item 1 de Mercado",
+        60.24
+      ],
+      [
+        "Item 2 de Mercado",
+        55.75
+      ]
+    ],
+    "observacao": "duplicata proposital do caso 1 — espera-se alerta de possível duplicidade"
+  }
+]

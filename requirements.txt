@@ -1,0 +1,10 @@
+# Versão recomendada de Python: 3.11 a 3.13 (evita compilação local no Windows)
+streamlit==1.68.0
+groq==0.13.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+pillow==13.0.0
+# pandas não é importado diretamente pelo app; faixa aberta evita erro de compilação no Python 3.15
+pandas>=2.2.0
+# Renderização de PDFs para imagem (sem dependência de Poppler)
+pypdfium2>=4.30.0

@@ -1,0 +1,53 @@
+{
+  "data_medicao": "2026-12-16",
+  "modelo": "qwen/qwen3.8-27b",
+  "precos_referencia_usd_por_1m": {
+    "entrada": 0.2,
+    "saida": 0.6
+  },
+  "resumo_log_bruto": {
+    "total_registros": 54,
+    "sucessos": 36,
+    "erros_429_otpm_1000": 18,
+    "max_tokens_saida_observado": 389,
+    "latencia_chamadas_sem_throttling_menor_5s": {
+      "n": 9,
+      "media_s": 1.853,
+      "mediana_s": 1.547,
+      "min_s": 1.226,
+      "max_s": 3.638
+    },
+    "latencia_chamadas_com_throttling_maior_igual_5s": {
+      "n": 27,
+      "media_s": 24.268,
+      "mediana_s": 25.663
+    }
+  },
+  "comparativo_prompts": [
+    {
+      "prompt": "extracao_v1.md",
+      "casos_avaliados": "10/10",
+      "acerto_legado": "7/10 (70%)",
+      "tokens_entrada_total": 23260,
+      "tokens_saida_total": 3097,
+      "latencia_media_s": 23.352,
+      "custo_total_usd": 0.006511
+    },
+    {
+      "prompt": "extracao_v2.md",
+      "casos_avaliados": "10/10",
+      "acerto_legado": "10/10 (100%)",
+      "tokens_entrada_total": 25340,
+      "tokens_saida_total": 3086,
+      "latencia_media_s": 21.28,
+      "custo_total_usd": 0.00692,
+      "observacao_caso_9": "Aprovado por campos_nao_lidos; confiança retornada foi 0,85 pois apenas CNPJ e Data estavam borrados na nota_09.png."
+    }
+  ],
+  "estimativa_custo_mensal_v2": {
+    "cenario_pequeno_10u_5n_30d": 1.04,
+    "cenario_referencia_50u_10n_30d": 10.38,
+    "cenario_referencia_com_margem_15pct": 11.94,
+    "cenario_alto_200u_10n_30d": 41.52
+  }
+}
